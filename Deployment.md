@@ -60,8 +60,4 @@ $ docker run -d -p 9000:9000 portainer/portainer -v /path/to/certs:/certs -H tcp
 
 ## Without Docker
 
-Deployment strategies:
-
-* TLS
-* Nginx reverse proxy
-* Without Docker
+TODO.
