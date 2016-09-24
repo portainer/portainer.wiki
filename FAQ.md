@@ -1,4 +1,4 @@
-FAQ
+# FAQ
 
 ## How can I configure my reverse proxy to serve Portainer?
 
