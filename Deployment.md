@@ -1,6 +1,6 @@
 # How to deploy Portainer
 
-Here you'll find more information on how to start Portainer.
+Here you'll find more information on how to deploy Portainer.
 
 Portainer can be deployed using Docker (recommended way) or by downloading and extracting the Portainer archive.
 
